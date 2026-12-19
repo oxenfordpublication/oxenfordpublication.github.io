@@ -83,5 +83,5 @@ input,textarea,select{width:100%;font:1rem var(--ui);padding:12px;border:1.5px s
 .ab{display:grid;gap:30px}@media(min-width:760px){.ab{grid-template-columns:200px 1fr}}
 footer{background:var(--navy);color:#C9D0E2;margin-top:0;padding:44px 0 30px;font:.92rem var(--ui)}
 footer a{color:#E3BF6E}footer .fn{font:600 1.1rem var(--disp);letter-spacing:.2em;color:#E3BF6E}
-footer .fl a{margin-right:18px;white-space:nowrap}
+footer .fl{display:flex;flex-wrap:wrap;gap:8px 20px}footer .fl a{white-space:nowrap}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gc{transition:none}}
