@@ -76,3 +76,9 @@ footer .fine a{color:#7d86a0;margin:0;text-decoration:underline}
 .steps{counter-reset:s;list-style:none;padding:0;display:grid;gap:26px}.steps li{counter-increment:s;padding-left:64px;position:relative}
 .steps li::before{content:counter(s,upper-roman);position:absolute;left:0;top:-4px;font:600 1.9rem var(--serif);color:var(--gold)}
 .steps b{display:block;font:600 1.3rem var(--serif)}
+
+.forau{margin-top:90px;border-top:1px solid var(--line);background:var(--paper);text-align:center;padding:54px 0}.forau .btn{margin:0}
+
+@media(min-width:640px){.au2{grid-template-columns:180px 1fr!important;gap:32px!important}}
+footer .forau{margin-top:40px;padding-top:30px;border-top:1px solid rgba(244,236,216,.18);text-align:center}footer .forau .eyebrow{color:#e3c26e}footer .forau .btn{background:#e3c26e;border-color:#e3c26e;color:#0b1630;margin:0}
+footer .forau{background:transparent;padding:30px 0 0;border-top:1px solid rgba(244,236,216,.18)}

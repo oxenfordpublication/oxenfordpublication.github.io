@@ -1,17 +1,14 @@
-<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://oxenfordpublication.github.io/</loc></url>
-<url><loc>https://oxenfordpublication.github.io/books.html</loc></url>
-<url><loc>https://oxenfordpublication.github.io/genres.html</loc></url>
-<url><loc>https://oxenfordpublication.github.io/imprints.html</loc></url>
-<url><loc>https://oxenfordpublication.github.io/pricing.html</loc></url>
-<url><loc>https://oxenfordpublication.github.io/about.html</loc></url>
-<url><loc>https://oxenfordpublication.github.io/contact.html</loc></url>
-<url><loc>https://oxenfordpublication.github.io/submit.html</loc></url>
-<url><loc>https://oxenfordpublication.github.io/policy.html</loc></url>
-<url><loc>https://oxenfordpublication.github.io/genre.html?g=fiction</loc></url>
-<url><loc>https://oxenfordpublication.github.io/genre.html?g=nonfiction</loc></url>
-<url><loc>https://oxenfordpublication.github.io/genre.html?g=poetry</loc></url>
-<url><loc>https://oxenfordpublication.github.io/genre.html?g=children</loc></url>
-<url><loc>https://oxenfordpublication.github.io/genre.html?g=thriller</loc></url>
-<url><loc>https://oxenfordpublication.github.io/genre.html?g=academic</loc></url>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://oxenfordpublication.github.io/</loc></url>
+  <url><loc>https://oxenfordpublication.github.io/bookshelf.html</loc></url>
+  <url><loc>https://oxenfordpublication.github.io/authors.html</loc></url>
+  <url><loc>https://oxenfordpublication.github.io/genres.html</loc></url>
+  <url><loc>https://oxenfordpublication.github.io/imprints.html</loc></url>
+  <url><loc>https://oxenfordpublication.github.io/academic.html</loc></url>
+  <url><loc>https://oxenfordpublication.github.io/publication.html</loc></url>
+  <url><loc>https://oxenfordpublication.github.io/press.html</loc></url>
+  <url><loc>https://oxenfordpublication.github.io/standards.html</loc></url>
+  <url><loc>https://oxenfordpublication.github.io/about.html</loc></url>
+  <url><loc>https://oxenfordpublication.github.io/correspondence.html</loc></url>
 </urlset>
