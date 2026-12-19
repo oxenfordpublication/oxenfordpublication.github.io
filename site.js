@@ -9,7 +9,7 @@ const C={
  crypto:{network:"",address:""},   // e.g. network "TRC20" and your USDT wallet address
  bank:"",                          // optional bank details text; if empty we say details are sent by email
  // ONE link per store: every book's Buy button opens your author page there.
- buy:{"Apple Books":"https://books.apple.com/us/author/mohiuddin-bhuiyan/id1894515605?see-all=books","Barnes & Noble":"https://www.barnesandnoble.com/search?attributes.contributorId=32935134&contributorName=Mohiuddin%20Bhuiyan&orderBy=attributes.mfield_bnb__salesRank","Fables:https://fable.co/author/mohiuddin-bhuiyan},
+ buy:{"Apple Books":"https://books.apple.com/us/author/mohiuddin-bhuiyan/id1894515605?see-all=books","Barnes & Noble":"https://www.barnesandnoble.com/search?attributes.contributorId=32935134&contributorName=Mohiuddin%20Bhuiyan&orderBy=attributes.mfield_bnb__salesRank"},
  methods:["Payoneer","Binance Pay","Bank transfer","Crypto (USDT)"],
  turn:{ebook:"24 to 72 hours",print:"1 to 7 days",audio:"several months",ebookLate:"within 7 days"},
  price:{ebookOne:9.99,ebookAll:19.99,print:19.99,bundleOff:6,audio:29.99,late:{ebook:4.99,print:9.99,audio:9.99}},
