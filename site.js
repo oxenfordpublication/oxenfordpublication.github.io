@@ -28,15 +28,31 @@ const C={
  offer:["Guaranteed global publication","Ebook live in {te}, print in {tp}","An ISBN for your book","Professional cover design","Ebook and print interior formatting","Distribution to stores and libraries worldwide","Audiobook production and release (optional)","7-day launch marketing for every book","An author bio page with your picture","A QR code of authenticity for your printed copy","Promotional pages for your other books inside your book","{r}% of your royalties, paid by Payoneer, bank transfer or crypto"],
  // Your books. Cover = file name you uploaded. Link = paste your universal link between the last two quotes. Format: [title, one line, genre id, author, cover file (optional), buy link (optional)]
  books:[
- // ACTIVE BOOKS (shown on the site). Every Buy button opens your Apple Books / Barnes & Noble author page.
- // 6th item "" = use the author page links. Put a direct link there to override for one book. 7th item "Coming soon" hides the Buy buttons.
+ // YOUR BOOKS: 6th item "" = Buy buttons use your author-page links. 7th item "Coming soon" hides the buttons.
+ // SAMPLE titles have "sample" as the 7th item: they show no buy buttons. Delete a sample line any time.
  ["The Powerhouse 1: Peacemaker","Book 1 of The Powerhouse. The world has governments. Governments have masters.","fiction","Mohiuddin Bhuiyan","powerhouse-1.jpg",""],
- ["The Powerhouse 2: Conqueror’s Curse","Book 2 of The Powerhouse saga.","fiction","Mohiuddin Bhuiyan","powerhouse-2.jpg",""],
- ["The Powerhouse 3: Don Vincent","Book 3 of The Powerhouse saga.","fiction","Mohiuddin Bhuiyan","powerhouse-3.jpg",""],
+ ["Ashes Under Linden Street","A family, a burned-down house and the street that remembers.","fiction","Clara Whitcombe","sample-ashes.jpg","","sample"],
  ["Philosophy","A tale of the journey of knowledge.","nonfiction","Mohiuddin Bhuiyan","philosophy.jpg",""],
+ ["Ledger of a Small Fortune","What one household learned from fifty years of careful accounts.","nonfiction","Henrik Dalgaard","sample-ledger.jpg","","sample"],
+ ["The Powerhouse 2: Conqueror’s Curse","Book 2 of The Powerhouse saga.","fiction","Mohiuddin Bhuiyan","powerhouse-2.jpg",""],
+ ["Salt Tide Almanac","Poems for the turning of the sea and the year.","poetry","Julian Pryce","sample-salt-tide.jpg","","sample"],
  ["Anatomy of Civilization","A clinical examination of human history.","nonfiction","Mohiuddin Bhuiyan","anatomy-of-civilization.jpg",""],
+ ["Pip and the Paper Moon","A little mouse builds a moon from paper and kindness.","children","Eilidh MacRae","sample-pip.jpg","","sample"],
+ ["The Powerhouse 3: Don Vincent","Book 3 of The Powerhouse saga.","fiction","Mohiuddin Bhuiyan","powerhouse-3.jpg",""],
+ ["Nine Minutes Past Midnight","A night-shift detective has nine minutes to find a missing witness.","thriller","Oliver Hartley","sample-nine-minutes.jpg","","sample"],
  ["Behind the Barricades","The psychology, culture and unseen reality of military life.","nonfiction","Mohiuddin Bhuiyan","behind-the-barricades.jpg",""],
+ ["Urban Resilience: A Methods Handbook","Tools for studying how cities recover from shock.","academic","Dr. Imani Reyes","sample-urban.jpg","","sample"],
  ["Physics for All","From everyday moments to the laws that rule the universe.","academic","Mohiuddin Bhuiyan","physics-for-all.jpg",""],
+ ["A House Called Tessaly","Three summers, one hillside house and the secret it keeps.","fiction","Ibrahim Nasser","sample-tessaly.jpg","","sample"],
+ ["Lantern Verses","A first collection of night poems.","poetry","Rafael Quintero","sample-lantern-verses.jpg","","sample"],
+ ["The Very Sleepy Dragon of Dunmore","A bedtime tale about a dragon who cannot stay awake.","children","Tobias Wren","sample-sleepy-dragon.jpg","","sample"],
+ ["The Quiet Informant","A translator hears something she was never meant to.","thriller","Lena Vogel","sample-informant.jpg","","sample"],
+ ["Walking Home to Lisbon","A memoir of one long walk across a country.","nonfiction","Amara Okonkwo","sample-lisbon.jpg","","sample"],
+ ["The Winter Orchard Letters","Letters between two sisters across one long winter.","fiction","Sofia Marlowe","sample-winter-orchard.jpg","","sample"],
+ ["Small Hours, Open Windows","Poems written between midnight and morning.","poetry","Mei-Lin Zhou","sample-small-hours.jpg","","sample"],
+ ["Nell Counts the Stars","A counting story for sleepy eyes.","children","Nadia Farouk","sample-nell-stars.jpg","","sample"],
+ ["Cold Harbour Protocol","A port, a leaked file and a clock that will not stop.","thriller","Daniel Achebe","sample-cold-harbour.jpg","","sample"],
+ ["Introduction to Computational Statistics","A clear first course for students and researchers.","academic","Prof. Anton Sørensen","sample-statistics.jpg","","sample"],
  ["The Powerhouse 4: The Serpents","Book 4 of The Powerhouse saga.","fiction","Mohiuddin Bhuiyan","powerhouse-4.jpg","","Coming soon"],
  ["The Powerhouse 5: The Great King","Book 5 of The Powerhouse saga.","fiction","Mohiuddin Bhuiyan","powerhouse-5.jpg","","Coming soon"],
 
@@ -67,7 +83,7 @@ $("#ft").innerHTML=`<div class="w"><div class="fn">OXENFORD PUBLICATION</div><p 
 const th=g=>`style="--gf:${g[3]};--gb:${g[4]};--gi:${g[5]};--ga:${g[6]};--gp:${g[7]};font-family:${g[3]}"`;
 const gcards=b=>`<div class="gg">${G.map(g=>`<a class="gc" href="${b||"genre.html?g="}${g[0]}" ${th(g)}><b>${g[1]}</b><span>${g[2]}</span></a>`).join("")}</div>`;
 const HT=[300,330,310,320,295,335,305,325,315,340,300,330];
-const shelf=()=>`<div class="shelf" role="navigation" aria-label="Oxenford books">${C.books.map((b,i)=>{const g=gid(b[2]);return`<a class="bk" href="${b[6]?"books.html":(b[5]||Object.values(C.buy)[0])}"${b[6]?"":' target="_blank" rel="noopener"'} title="${b[0]}, ${b[3]}" style="height:${HT[i%12]}px;background:${g[4]};color:${g[6]};font-family:${g[3]};border-color:${g[6]}">${b[0]}</a>`}).join("")}</div>`;
+const shelf=n=>`<div class="shelf" role="navigation" aria-label="Oxenford books">${C.books.slice(0,n||99).map((b,i)=>{const g=gid(b[2]);return`<a class="bk" href="${b[6]=="sample"?"genre.html?g="+g[0]:b[6]?"books.html":(b[5]||Object.values(C.buy)[0])}"${b[6]?"":' target="_blank" rel="noopener"'} title="${b[0]}, ${b[3]}" style="height:${HT[i%12]}px;background:${g[4]};color:${g[6]};font-family:${g[3]};border-color:${g[6]}">${b[0]}</a>`}).join("")}</div>`;
 const gs=()=>`<div class="shelf" role="navigation" aria-label="Genres"><img class="ls" src="spine.png" alt="Oxenford Publication spine logo">${G.map((g,i)=>`<a class="sp" href="genre.html?g=${g[0]}" style="height:${[260,300,245,285,255,290][i]}px;background:${g[4]};color:${g[6]};font-family:${g[3]};border-color:${g[6]}">${g[1]}<i>Genre</i></a>`).join("")}</div>`;
 const dvh=f=>`<div class="dv">${C.divisions.map(d=>`<div class="dc"><span class="k">${d[1]}</span><h3>${d[0]}</h3><p>${d[2]}</p>${f?`<ul>${d[5].map(x=>`<li>${x}</li>`).join("")}</ul>`:""}<a class="btn o" href="${d[3]}">${d[4]}</a></div>`).join("")}</div>`;
 const divs=()=>`<div class="w sec"><h2>One house, three imprints</h2><p class="lead">We are the publisher, the printer and the distributor. Your book stays in our hands until it reaches the reader.</p>${dvh()}<p><a class="btn o" href="imprints.html">Meet the imprints</a></p></div>`;
@@ -85,9 +101,9 @@ ${trust()}${partners()}${divs()}
 <div class="w sec"><div class="ab2"><div><h2>How it works</h2><ol class="steps" style="grid-template-columns:1fr"><li><h3>Send your manuscript</h3><p>A Word or Google Docs file is all we need to begin. Our editors will let you know about it.</p></li><li><h3>We make it a book</h3><p>Editing, interior and cover design, ISBN, author bio with photo, and ebook, print and audio files.</p></li><li><h3>Published worldwide</h3><p>Your book goes on sale in stores and libraries around the world, and we pay your royalty share.</p></li></ol></div>
 <div class="pc offer"><h3>What you get</h3><ul>${C.offer.map(o=>`<li>${o.replace("{r}",C.royalty).replace("{te}",C.turn.ebook).replace("{tp}",C.turn.print)}</li>`).join("")}</ul><p style="margin:14px 0 0"><a class="btn g" href="pricing.html">See prices</a><a class="btn o" href="submit.html">Submit</a></p></div></div></div>
 <div class="w sec"><h2>7-day launch marketing, included with every book</h2><p class="lead">The first week decides how a book is found. We work on yours every day of it.</p>${mk()}</div>
-<div class="w sec"><h2>Featured titles</h2>${shelf()}<p><a class="btn o" href="books.html">See all books</a></p></div>
+<div class="w sec"><h2>Featured titles</h2>${shelf(16)}<p><a class="btn o" href="books.html">See all books</a></p></div>
 <div class="w sec"><h2>Choose your genre</h2><p class="lead">Every genre has its own editor and its own page.</p>${gcards()}</div>${cta()}`,
-books:()=>wrap(`<h1>Our books</h1><p class="lead">Titles from every genre we publish, available worldwide.</p><p>${Object.entries(C.buy).map(x=>`<a class="btn g" href="${x[1]}" target="_blank" rel="noopener">All books on ${x[0]}</a>`).join("")}</p>${shelf()}<div class="gg" style="margin-top:30px">${C.books.map(b=>{const g=gid(b[2]);return`<div class="bc" ${th(g)}>${b[4]?`<img src="${b[4]}" onerror="this.remove()" alt="${b[0]} cover" style="width:100%;max-width:190px;margin:0 0 14px;box-shadow:0 6px 18px rgba(0,0,0,.35)">`:""}<small>${g[1]}</small><b>${b[0]}</b><small style="color:inherit;opacity:.8">${b[3]}</small><span>${b[1]}</span>${b[6]?`<p style="margin:14px 0 0"><b>${b[6]}</b></p>`:buyBtns(b)}</div>`}).join("")}</div>`)+cta(),
+books:()=>wrap(`<h1>Our books</h1><p class="lead">Titles from every genre we publish, available worldwide.</p><p>${Object.entries(C.buy).map(x=>`<a class="btn g" href="${x[1]}" target="_blank" rel="noopener">All books on ${x[0]}</a>`).join("")}</p>${shelf()}<div class="gg" style="margin-top:30px">${C.books.map(b=>{const g=gid(b[2]);return`<div class="bc" ${th(g)}>${b[4]?`<img src="${b[4]}" onerror="this.remove()" alt="${b[0]} cover" style="width:100%;max-width:190px;margin:0 0 14px;box-shadow:0 6px 18px rgba(0,0,0,.35)">`:""}<small>${g[1]}</small><b>${b[0]}</b><small style="color:inherit;opacity:.8">${b[3]}</small><span>${b[1]}</span>${b[6]=="sample"?"":b[6]?`<p style="margin:14px 0 0"><b>${b[6]}</b></p>`:buyBtns(b)}</div>`}).join("")}</div><p class="note" style="margin-top:22px">Some titles shown are samples that illustrate our catalogue layout.</p>`)+cta(),
 genres:()=>wrap(`<h1>Genres</h1><p class="lead">Pick a genre to meet its editor and see what we look for.</p>${gcards()}`)+cta(),
 imprints:()=>wrap(`<h1>Our imprints</h1><p class="lead">Publisher, printer and distributor under one roof.</p>${dvh(1)}`)+cta(),
 pricing:()=>wrap(`<h1>Pricing</h1><p class="lead">${C.offerEnds?`Launch offer, ends ${C.offerEnds}.`:"Launch prices."} Typical market prices for similar services are crossed out. Everything is made from your Word or Google Docs file.</p><div class="price">
