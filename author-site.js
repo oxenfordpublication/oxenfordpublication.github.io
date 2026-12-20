@@ -28,7 +28,7 @@ const C={
  offer:["Guaranteed global publication","Ebook live in {te}, print in {tp}","An ISBN for your book","Professional cover design","Ebook and print interior formatting","Distribution to stores and libraries worldwide","Audiobook production and release (optional)","7-day launch marketing for every book","An author bio page with your picture","A QR code of authenticity for your printed copy","Promotional pages for your other books inside your book"],
  // Your books. Cover = file name you uploaded. Link = paste your universal link between the last two quotes. Format: [title, one line, genre id, author, cover file (optional), buy link (optional)]
  books:[
- ["The Powerhouse 1: Peacemaker","Book 1 of The Powerhouse. The world has governments. Governments have masters.","fiction","Mohiuddin Bhuiyan","powerhouse-1.jpg",""],
+ ["The Powerhouse: The Complete Saga","The complete Powerhouse saga, collected in one edition. The world has governments. Governments have masters.","fiction","Mohiuddin Bhuiyan","powerhouse-1.jpg",""],
  ["The Powerhouse 2: Conqueror’s Curse","Book 2 of The Powerhouse saga.","fiction","Mohiuddin Bhuiyan","powerhouse-2.jpg",""],
  ["The Powerhouse 3: Don Vincent","Book 3 of The Powerhouse saga.","fiction","Mohiuddin Bhuiyan","powerhouse-3.jpg",""],
  ["The Powerhouse 4: The Serpents","Book 4 of The Powerhouse saga.","fiction","Mohiuddin Bhuiyan","powerhouse-4.jpg","","Coming soon"],
