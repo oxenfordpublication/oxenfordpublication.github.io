@@ -85,3 +85,7 @@ footer{background:var(--navy);color:#C9D0E2;margin-top:0;padding:44px 0 30px;fon
 footer a{color:#E3BF6E}footer .fn{font:600 1.1rem var(--disp);letter-spacing:.2em;color:#E3BF6E}
 footer .fl{display:flex;flex-wrap:wrap;gap:8px 20px}footer .fl a{white-space:nowrap}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gc{transition:none}}
+
+/* Keep the author bookshelf covers uniform and proportionate on all screens. */
+.shelf .ls{height:clamp(190px,32vw,300px);width:auto;max-width:none;object-fit:contain;object-position:bottom}
+@media(max-width:520px){.shelf .ls{height:220px}}
